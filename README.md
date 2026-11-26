@@ -1,6 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=180&section=header&text=Zaineb&fontSize=55&fontColor=ffffff&desc=Cybersecurity%20%26%20DevOps%20Student&descSize=18" width="100%" alt="Zaineb banner"/>
-
-bash
+```bash
 $ whoami
 zaineb — cybersecurity & devops student
 
@@ -9,6 +7,7 @@ python · linux · networking · bug bounty · cloud & devops · web security
 
 $ cat now.txt
 building a web app Security IP Checker · learning Docker · DevOps & Cloud Advancement Diploma
+```
 
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
